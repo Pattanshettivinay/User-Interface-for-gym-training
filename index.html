@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ashok Fitness</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <h1>Ashok Fitness</h1>
+      <p>Train Hard. Stay Strong. Be Unstoppable.</p>
+      <button onclick="scrollToSection('programs')">Join Now</button>
+    </div>
+  </header>
+
+  <!-- Programs -->
+  <section id="programs" class="section">
+    <h2>Our Programs</h2>
+    <div class="cards">
+      <div class="card" onclick="openModal('Strength Training')">
+        <h3>Strength Training</h3>
+        <p>Build power and endurance with professional guidance.</p>
+      </div>
+      <div class="card" onclick="openModal('Yoga Training')">
+        <h3>Yoga & Flexibility</h3>
+        <p>Improve balance, posture, and mental clarity.</p>
+      </div>
+      <div class="card" onclick="openModal('HIIT Training')">
+        <h3>HIIT Bootcamp</h3>
+        <p>Burn fat fast with high-intensity group training.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainers -->
+  <section class="section gray-bg">
+    <h2>Meet Our Trainers</h2>
+    <div class="cards">
+
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="images/ashok.png" alt="Alex Carter" />
+                <h3>Ashok</h3>
+                <p>Strength Coach</p>
+            </div>
+            <div class="flip-card-back">
+             <p>Dedicated to building strength and confidence, Ashok transforms workouts into a lifestyle of discipline and results.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="images/shilpa.png" alt="Shilpa" />
+                <h3>Shilpa</h3>
+                <p>Yoga Instructor</p>
+            </div>
+            <div class="flip-card-back">
+             <p>Blending breath, balance, and flow, Shilpa helps you reconnect with your body and find calm in every stretch.</p>
+            </div>
+        </div>
+    </div>
+      
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="images/Aryan.png" alt="Aryan" />
+                <h3>Aryan</h3>
+                <p>HIIT Instructor</p>
+            </div>
+            <div class="flip-card-back">
+             <p>High energy, zero excuses — Aryan delivers fast-paced workouts that push limits and ignite results.</p>
+            </div>
+        </div>
+    </div>
+      
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <h2>What Our Members Say</h2>
+    <div class="cards">
+      <div class="card">
+        <p>“This gym changed my life! The trainers are incredible.”</p>
+        <small>- Ranbir</small>
+      </div>
+      <div class="card">
+        <p>“The equipment is top-notch and the vibe is always positive.”</p>
+        <small>- Ranveer</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+  <h2>Membership Plans</h2>
+  <div class="plans">
+    <div class="plan-card">
+      <h3>Basic</h3>
+      <p class="price">1000/month</p>
+      <ul>
+        <li>Gym Access</li>
+        <li>Locker Room</li>
+        <li>1 Trainer Session</li>
+      </ul>
+      <button onclick="alert('Basic Plan Selected')">Select Plan</button>
+    </div>
+    <div class="plan-card">
+      <h3>Standard</h3>
+      <p class="price">1500/month</p>
+      <ul>
+        <li>Everything in Basic</li>
+        <li>Group Classes</li>
+        <li>Free Shaker Bottle</li>
+      </ul>
+      <button onclick="alert('Standard Plan Selected')">Choose Plan</button>
+    </div>
+    <div class="plan-card">
+      <h3>Premium</h3>
+      <p class="price">2500/month</p>
+      <ul>
+        <li>Everything in Standard</li>
+        <li>24/7 Access</li>
+        <li>Personal Trainer</li>
+      </ul>
+      <button onclick="alert('Premium Plan Selected')">Choose Plan</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section class="cta">
+    <h2>Ready to Get Started?</h2>
+    <p>Call us or visit our location today!</p>
+    <p>Opposite to Balmaruti temple, Dharwad</p>
+    <p><strong>+91 6361547892</strong></p>
+  </section>
+
+  <!-- Program Signup Modal -->
+<div id="programModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2>Sign Up for <span id="programName"></span></h2>
+    <form id="signupForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required />
+
+      <input type="hidden" id="selectedProgram" />
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Ashok Fitness. All rights reserved.
+  </footer>
+</body>
+</html>
